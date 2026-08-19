@@ -1,0 +1,22 @@
+[project]
+name = "triplab"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Jack Cain", email = "122126626+jack-r-cain@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "crewai[anthropic]==1.15.16",
+    "crewai-tools==1.15.16",
+    "python-dotenv>=1.2.3",
+    "tavily-python>=0.7.27",
+]
+
+[project.scripts]
+triplab = "triplab.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
